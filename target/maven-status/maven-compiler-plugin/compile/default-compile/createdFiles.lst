@@ -1,0 +1,9 @@
+com\gestaoalunos2026\controller\TesteExcecoesController.class
+com\gestaoalunos2026\controller\AlunoController.class
+com\gestaoalunos2026\exceptions\AcessoNaoAutorizadoException.class
+com\gestaoalunos2026\handle\CustomExceptionHandler.class
+com\gestaoalunos2026\exceptions\RequisicaoInvalidaException.class
+com\gestaoalunos2026\services\AlunoService.class
+com\gestaoalunos2026\model\Alunos.class
+com\gestaoalunos2026\exceptions\ExceptionResponse.class
+com\gestaoalunos2026\GestaoAlunos2026Application.class
